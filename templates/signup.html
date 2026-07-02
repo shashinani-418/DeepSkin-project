@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  	<title>Logon</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<link rel="stylesheet" href="static/assets/css/style.css">
+
+	</head>
+	<body>
+	<section class="ftco-section">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-6 text-center mb-5">
+					<h2 class="heading-section">Register</h2>
+				</div>
+			</div>
+			<div class="row justify-content-center">
+				<div class="col-md-6 col-lg-5">
+					<div class="login-wrap p-4 p-md-5">
+		      	<div class="icon d-flex align-items-center justify-content-center">
+		      		<span class="fa fa-user-o"></span>
+		      	</div>
+		      	<h3 class="text-center mb-4">Register the Account?</h3>
+			  <form action="/signup" method="POST" class="login-form">
+		      		<div class="form-group">
+		      			<input type="text" name="user" class="form-control rounded-left" placeholder="FirstName" required>
+		      		</div>
+					<div class="form-group">
+						<input type="text" name="name" class="form-control rounded-left" placeholder="LastName" required>
+					</div>
+
+					<div class="form-group">
+						<input type="text" name="email" class="form-control rounded-left" placeholder="Email" required>
+					</div>
+
+					<div class="form-group">
+						<input type="text" name="mobile" class="form-control rounded-left" placeholder="Mobile" required>
+					</div>
+
+					<div class="form-group">
+						<input type="number" name="age" class="form-control rounded-left" placeholder="Age" required>
+					</div>
+
+					<div class="form-group">
+						<select name="gender" class="form-control rounded-left" required>
+							<option value="">Select Gender</option>
+							<option value="Male">Male</option>
+							<option value="Female">Female</option>
+							<option value="Other">Other</option>
+						</select>
+					</div>
+
+					<div class="form-group">
+						<textarea name="address" class="form-control rounded-left" placeholder="Address" rows="3" required></textarea>
+					</div>
+
+					<div class="form-group">
+						<textarea name="medical_history" class="form-control rounded-left" placeholder="Medical History" rows="3" required></textarea>
+					</div>
+
+					<div class="form-group">
+						<input type="text" name="affected_body_area" class="form-control rounded-left" placeholder="Affected Body Area" required>
+					</div>
+
+					<div class="form-group d-flex">
+					<input type="password" name="password" class="form-control rounded-left" placeholder="Password" required>
+					</div>
+	            
+	            <div class="form-group">
+	            	<button type="submit" class="btn btn-primary rounded submit p-3 px-5">Register</button>
+	            </div>
+				<br><br><br><br>
+				<div class="form-group d-md-flex">
+	            	<div class="w-50">
+	            
+								
+									<a href="/login">Already have an account? <span>Click Here</span></a>
+								
+	            </div>
+	          </form>
+	        </div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<script src="static/assets/js/jquery.min.js"></script>
+  <script src="static/assets/js/popper.js"></script>
+  <script src="static/assets/js/bootstrap.min.js"></script>
+  <script src="static/assets/js/main.js"></script>
+
+	</body>
+</html>
+

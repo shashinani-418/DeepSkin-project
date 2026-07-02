@@ -1,0 +1,26 @@
+h<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Details</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-5">
+
+    <h2>Prediction Details</h2>
+    <hr>
+
+    <p><strong>Patient Name:</strong> {{ result[1] }}</p>
+    <p><strong>Age:</strong> {{ result[2] }}</p>
+    <p><strong>Gender:</strong> {{ result[3] }}</p>
+    <p><strong>Prediction:</strong> {{ result[4] }}</p>
+    <p><strong>Date:</strong> {{ result[6] }}</p>
+
+    {% if result[5] %}
+        <img src="{{ result[5] }}" class="img-fluid mt-3" style="max-width:300px;">
+    {% endif %}
+
+    <br><br>
+    <a href="/history" class="btn btn-secondary">Back to History</a>
+
+</body>
+</html>
